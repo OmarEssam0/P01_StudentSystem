@@ -9,7 +9,7 @@ namespace orm_task.models
 {
     public class Students
     {
-        public int StudentId { get; set; }
+        public int StudentsId { get; set; }
         public string? Birthday { get; set; }
         [StringLength(100)]
         [Unicode(false)]

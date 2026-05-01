@@ -8,7 +8,7 @@ namespace orm_task.models
 {
     public class Courses
     {
-        public int CourseId { get; set; }
+        public int CoursesId { get; set; }
         [Unicode]
         public string? Description { get; set; }
         public DateTime EndDate { get; set; }

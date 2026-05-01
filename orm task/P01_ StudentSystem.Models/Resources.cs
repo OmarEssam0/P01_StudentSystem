@@ -17,8 +17,8 @@ namespace orm_task.models
     public class Resources
     {
         public int ResourcesId { get; set; }
-        public string CourseId { get; set; }
-        [ForeignKey(nameof(CourseId))]
+        public int CoursesId { get; set; }
+        [ForeignKey(nameof(CoursesId))]
         public Courses Courses { get; set; }
         [StringLength(50)]
         [Unicode]
